@@ -1,0 +1,11 @@
+{
+  "kill": false,
+  "esp": true,
+  "aim": true,
+  "trigger": true,
+  "safe": true,
+  "speed": false,
+  "jump": false,
+  "noclip": false,
+  "message": ""
+}
